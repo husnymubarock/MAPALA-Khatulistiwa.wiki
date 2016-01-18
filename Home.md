@@ -1,0 +1,3 @@
+Welcome to the MAPALA-Khatulistiwa wiki!
+MAPALA Khatulistiwa merupakan salah satu UKM yang ada di bawah naungan AMIK Bina Sarana Informatika Pontianak berdiri pada tanggal 8 Februari 2011, seiring dengan berjalanya waktu dan rangkaian kegiatan yang telah kami laksanakan, maka sudah seharusnya data administrasi dan arsip dokumentasi disimpan dalam satu prangkat komputer untuk mempermudah pengolahan data-data organisasi. [Link](https://www.facebook.com/mapala.khatulistiwa?ref=ts&fref=ts)
+![logo](https://www.facebook.com/photo.php?fbid=557689307654688&set=a.103603243063299.7886.100002408714185&type=3&theater)
